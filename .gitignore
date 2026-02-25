@@ -1,0 +1,92 @@
+# Visual Studio
+.vs/
+*.ilk
+*.meta
+*.obj
+*.iobj
+*.pch
+*.pdb
+*.ipdb
+*.pgc
+*.pgd
+*.rsp
+*.sbr
+*.tlb
+*.tli
+*.tlh
+*.tmp
+*.tmp_proj
+*_wpftmp.csproj
+*.log
+*.tlog
+*.vspscc
+*.vssscc
+.builds
+*.pidb
+*.svclog
+*.scc
+*.user
+*_i.c
+*_p.c
+*_h.h
+*.aps
+*.opendb
+*.db
+
+# Build output
+/bin/
+/Debug/
+/Release/
+/x64/
+/x86/
+/build/
+**/Debug/
+**/Release/
+**/obj/
+**/bin/
+
+# Binary deps (not tracked - obtain separately)
+deps/lief/
+deps/openssl/
+
+# CS:GO source (reference only - leaked code)
+cstrike15_src-master/
+
+# SourceMod SDK (reference only)
+sourcemod-master/
+
+# Third-party hooking lib
+minhook/
+
+# PowerShell utility scripts
+*.ps1
+
+# Server (TypeScript C2 - not C++)
+server/
+
+# Documentation
+docs/
+
+# Old/legacy code
+old-project/
+
+# Test utilities
+test_external/
+
+# Runtime config / offset dumps
+config.json
+csgo.hpp
+
+# Test output binaries
+*.dll
+*.exe
+nul
+
+# Node.js
+node_modules/
+
+# Claude AI metadata
+.claude/
+task.md
+implementation_plan.md
+project_overview.md
